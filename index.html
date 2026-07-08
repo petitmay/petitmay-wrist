@@ -81,7 +81,7 @@ function calc(){
   let wrist;
   if(gender==='female') wrist = 13.1 + (h-155)*0.025 + (w-45)*0.055;
   else wrist = 15.0 + (h-170)*0.025 + (w-65)*0.055;
-  wrist = wrist + 1.0;
+  wrist = wrist + 1.5;
   wrist=Math.min(Math.max(wrist,13),22);
   wrist=roundHalf(wrist);
   let finished=roundHalf(wrist+1.5);
